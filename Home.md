@@ -20,7 +20,9 @@
 
 ## design: practice lots of level layout sketches
 - think of three (3) player experience goals for a first/third person game ("scary", "make player feel ____", "make player confused in a good way", "feel like a prison", "feel like central park", etc.)
-- for each experience goal, **ON PAPER** sketch 5 parti diagrams to warm up (spend 10-30 seconds for each diagram), then spend 10-15 minutes to sketch 1 "good layout" and 1 "bad layout"... **ON PAPER! AND DO A SET OF SKETCHES FOR EACH EXPERIENCE GOAL!**
+- **for each experience goal**, do a set of drawings **ON PAPER**...
+     - sketch 5 parti diagrams to warm up (spend 10-30 seconds for each diagram)
+     - spend 10-15 minutes to sketch 1 "good layout" and 1 "bad layout"
 - bring all paper sketches to class next week
 - in ``#g162_leveldesign-hw1``, post 1 zoomed-out photo of all the paper sketches together
 
