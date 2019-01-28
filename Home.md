@@ -18,7 +18,7 @@
           - what parts do you want to know more about? (+ write the timestamp!)
           - if the video was confusing, which part was confusing? (+ write the timestamp!)
 
-## design: level layout sketches
+## design: practice lots of level layout sketches
 - think of three (3) player experience goals for a first/third person game ("scary", "make player feel ____", "make player confused in a good way", "feel like a prison", "feel like central park", etc.)
 - for each experience goal, **ON PAPER** sketch 5 parti diagrams to warm up (spend 10-30 seconds for each diagram), then spend 10-15 minutes to sketch 1 "good layout" and 1 "bad layout"... **ON PAPER! AND DO A SET OF SKETCHES FOR EACH EXPERIENCE GOAL!**
 - bring all paper sketches to class next week
