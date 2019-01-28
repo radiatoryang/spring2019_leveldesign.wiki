@@ -26,7 +26,8 @@
 - bring all paper sketches to class next week
 - in ``#g162_leveldesign-hw1``, post 1 zoomed-out photo of all the paper sketches together
 
-## if you are serious about level design, you should get a sketchbook for this class... I recommend a cheap 9x12 inch 100 page newsprint pad (~$5 USD) for sketching
+## if you are serious about level design, you should get a sketchbook for this class
+I recommend a cheap 9x12 inch 100 page newsprint pad (~$5 USD) for sketching
 
 ## prepare: install Unreal Engine 4.21.x
 - if you haven't already, download and install, see if it runs on your computer (you should've done this already though)
