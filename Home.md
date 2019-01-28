@@ -10,7 +10,7 @@
 
 ## reading: "Reading Architecture: Column and Wall" by Erika Naginsky, from Harvard EdX course "Architectural Imagination"
 - watch the whole video posted in ``#g162_leveldesign``
-- post "reading notes" in ``#g162_leveldesign-hw1`` (photo of handwritten notes, or upload typed document)...<br/> **your notes must include:**
+- post "reading notes" in ``#g162_leveldesign-hw01`` (photo of handwritten notes, or upload typed document)...<br/> **your notes must include:**
      - important terms, phrases, or ideas from the video, in your own words (100+ words)
      - sketch 1 drawing from the video, or paste 1 image from the video
      - 1 question about the video that you want to ask me or your classmates
@@ -24,7 +24,7 @@
      - sketch 5 parti diagrams to warm up (spend 10-30 seconds for each diagram)
      - spend 10-15 minutes to sketch 1 "good layout" and 1 "bad layout"
 - bring all paper sketches to class next week
-- in ``#g162_leveldesign-hw1``, post 1 zoomed-out photo of all the paper sketches together
+- in ``#g162_leveldesign-hw01``, post 1 zoomed-out photo of all the paper sketches together
 
 ## if you are serious about level design, you should get a sketchbook for this class
 I recommend a cheap 9x12 inch 100 page newsprint pad (~$5 USD) for sketching
