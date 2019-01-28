@@ -11,7 +11,7 @@
 ## reading: "Reading Architecture: Column and Wall" by Erika Naginsky, from Harvard EdX course "Architectural Imagination"
 - watch the whole video posted in ``#g162_leveldesign``
 - post "reading notes" in ``#g162_leveldesign-hw1`` (photo of handwritten notes, or upload typed document)...<br/> **your notes must include:**
-     - important terms, phrases, or ideas from the video, in your own words (50+ words)
+     - important terms, phrases, or ideas from the video, in your own words (100+ words)
      - sketch 1 drawing from the video, or paste 1 image from the video
      - 1 question about the video that you want to ask me or your classmates
           - what parts do you love or hate? (+ write the timestamp!)
