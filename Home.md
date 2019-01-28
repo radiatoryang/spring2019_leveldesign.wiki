@@ -1,0 +1,27 @@
+- Unreal Engine 4 tutorials: https://www.raywenderlich.com/unreal-engine
+- Slack: readings and discussion in #g162_leveldesign ... submit homework in #g162_leveldesign-hw
+- Projects and Blueprints from lecture: browse this github, maybe clone or download it https://github.com/radiatoryang/spring2019_leveldesign
+
+***
+
+# week 1 - intro to level design
+
+## reading: "Reading Architecture: Column and Wall" by Erika Naginsky, from Harvard EdX course "Architectural Imagination"
+- watch the whole video posted in ``#g162_leveldesign``
+- post "reading notes" in ``#g162_leveldesign-hw1`` (photo of handwritten notes, or upload typed document)... your notes must include:
+     - important terms, phrases, or ideas from the video, in your own words (50+ words)
+     - sketch 1 drawing from the video, or paste 1 image from the video
+     - 1 question about the video that you want to ask me or your classmates
+          - what parts do you love or hate?
+          - what parts do you want to know more about?
+          - if the video was confusing, which part was confusing?
+
+## design: level layout sketches
+- think of three (3) unique player experience goals for a first/third person game ("scary", "be confused in a good way", "feel like a forest", etc.)
+- for each experience goal, **ON PAPER** sketch 10 "parti" to warm up (spend 10-30 seconds for each parti), then sketch 1 "good layout" and 1 "bad layout"... **ON PAPER!!!**
+- bring all paper sketches to class next week
+- in ``#g162_leveldesign-hw1``, post 1 zoomed-out photo of all the paper sketches together
+
+## prepare: install Unreal Engine 4.21.x
+- if you haven't already, download and install, see if it runs on your computer (you should've done this already though)
+- if you have an older version, then update
