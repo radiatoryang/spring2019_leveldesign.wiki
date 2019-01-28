@@ -14,9 +14,9 @@
      - important terms, phrases, or ideas from the video, in your own words (50+ words)
      - sketch 1 drawing from the video, or paste 1 image from the video
      - 1 question about the video that you want to ask me or your classmates
-          - what parts do you love or hate?
-          - what parts do you want to know more about?
-          - if the video was confusing, which part was confusing?
+          - what parts do you love or hate? (+ write the timestamp!)
+          - what parts do you want to know more about? (+ write the timestamp!)
+          - if the video was confusing, which part was confusing? (+ write the timestamp!)
 
 ## design: level layout sketches
 - think of three (3) player experience goals for a first/third person game ("scary", "make player feel ____", "make player confused in a good way", "feel like a prison", "feel like central park", etc.)
