@@ -1,5 +1,5 @@
 - Unreal Engine 4 tutorials: https://www.raywenderlich.com/unreal-engine
-- Slack: readings and discussion in #g162_leveldesign ... submit homework in #g162_leveldesign-hw
+- Slack general is ``#g162_leveldesign``, submit homework in ``#g162_leveldesign-hw`` channels
 - Projects and Blueprints from lecture: browse this github, maybe clone or download it https://github.com/radiatoryang/spring2019_leveldesign
 
 ***
