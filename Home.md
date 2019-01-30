@@ -22,7 +22,12 @@
 - think of three (3) player experience goals for a first/third person game ("scary", "make player feel ____", "make player confused in a good way", "feel like a prison", "feel like central park", etc.)
 - **for each experience goal**, do a set of drawings **ON PAPER**...
      - sketch 5 parti diagrams to warm up (spend 10-30 seconds for each diagram)
-     - spend 10-15 minutes to sketch 1 "good layout" and 1 "bad layout"
+     - spend 10-15 minutes to sketch 1 "good layout" and 1 "bad layout" (top-down floorplan line drawings)
+          - draw the player's critical path (or label with numbers?)
+          - verticality or height difference (stairs, ramp)
+          - vary line width / line weight / line thickness
+          - share at least one wall between rooms
+          - label entry, exit, powerups, goal, button
 - bring all paper sketches to class next week
 - in ``#g162_leveldesign-hw01``, post 1 zoomed-out photo of all the paper sketches together
 
