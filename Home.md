@@ -4,6 +4,21 @@
 
 ***
 
+# week 2 - intro to UE4
+
+## reading: GDC China 2012 presentation on Layout
+- download the slides PDF from the Slack... there are no slide notes unfortunately
+- submit reading notes in ``#g162_leveldesign-hw02``
+
+## make: First Person player object blueprint in Unreal Engine 4
+- you got a paper copy in lab period, or download the PDF from the Slack
+
+## make: graybox/blockmesh one of your layout drawings from week 1
+- based on feedback, update your layout drawing
+- try to blockout the layout as best as you can
+- submit a zoomed-out screenshot (from the UE4 editor) of your level in ``g162_leveldesign-hw02``
+
+
 ![](https://cdn-images-1.medium.com/max/1600/1*4XvbmSJOS1reNuJL3O5nvw.jpeg)
 
 # week 1 - intro to level design
