@@ -18,6 +18,8 @@
 - try to blockout the layout as best as you can
 - submit a zoomed-out screenshot (from the UE4 editor) of your level in ``g162_leveldesign-hw02``
 
+***
+***
 
 ![](https://cdn-images-1.medium.com/max/1600/1*4XvbmSJOS1reNuJL3O5nvw.jpeg)
 
