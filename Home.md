@@ -7,8 +7,8 @@
 # week 2 - intro to UE4
 
 ## reading: GDC China 2012 presentation on Layout
-- download the slides PDF from the Slack... there are no slide notes unfortunately
-- submit reading notes in ``#g162_leveldesign-hw02``
+- download the slides PDF from the Slack... there are no slide notes unfortunately, and some of the slides are broken, but do your best to interpret
+- submit reading notes in ``#g162_leveldesign-hw02`` ... confused by any of the slides? MAKE A NOTE TO ASK ABOUT IT ON MONDAY!!!
 
 ## make: First Person player object blueprint in Unreal Engine 4
 - you got a paper copy in lab period, or download the PDF from the Slack
