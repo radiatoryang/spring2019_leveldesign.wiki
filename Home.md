@@ -17,7 +17,7 @@
 - based on feedback, update your layout drawing
 - try to blockout the layout as best as you can
 - IMPORTANT: pay attention to scale! add the fake human scale references I uploaded on Monday!
-- submit a zoomed-out screenshot (from the UE4 editor) of your level in ``g162_leveldesign-hw02``
+- submit a zoomed-out screenshot (from the UE4 editor) of your level in ``g162_leveldesign-hw02`` (fly above your level, look down, and take a screenshot)
 
 ***
 ***
