@@ -12,10 +12,12 @@
 
 ## make: First Person player object blueprint in Unreal Engine 4
 - you got a paper copy in lab period, or download the PDF from the Slack
+- when you are done, you do not need to submit anything, but make sure you use it to WALK AROUND YOUR GRAYBOX
 
 ## make: graybox/blockmesh one of your layout drawings from week 1
 - based on feedback, update your layout drawing
 - try to blockout the layout as best as you can
+- it doesn't have to be "gray"... use at least 2 different materials, maybe one Floor material and one Wall material?
 - IMPORTANT: pay attention to scale! add the fake human scale references I uploaded on Monday!
 - submit a zoomed-out screenshot (from the UE4 editor) of your level in ``g162_leveldesign-hw02`` (fly above your level, look down, and take a screenshot)
 
