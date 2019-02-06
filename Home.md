@@ -4,7 +4,7 @@
 
 ***
 
-# week 2 - intro to UE4
+# week 2 - intro to UE4, due Feb 11
 
 ## reading: GDC China 2012 presentation on Layout
 - download the slides PDF from the Slack... there are no slide notes unfortunately, and some of the slides are broken, but do your best to interpret
