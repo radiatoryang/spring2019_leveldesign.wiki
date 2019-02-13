@@ -16,7 +16,7 @@
      - think of an experience goal
      - sketch 5 partis to get your mind moving
      - sketch a layout (maybe use a different color pen for collectible placement)
-     - blockout in UE4, get it playable
+     - blockout in UE4, get it playable... aim for **3-5 minute gameplay time**
 - try to do everything in less than 5 hours, altogether; scope out your time!!!
 - submit 1 UE4 viewport screenshot to ``g162_leveldesign-hw03``
 - we will playtest each others levels next Wednesday
