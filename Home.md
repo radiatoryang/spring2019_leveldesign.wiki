@@ -4,6 +4,22 @@
 
 ***
 
+# week 3 - think about pacing + make a level with a mechanic, due Feb 20 (no class on Feb 18)
+
+## reading: GDC China 2012 presentation on Pacing
+- slides PDF are on the Slack
+- submit reading notes to ``g162_leveldesign-hw03``
+
+## make: a short level where we move around and collect items
+- practice the entire process, all in one go:
+     - think of an experience goal
+     - sketch 5 partis to get your mind moving
+     - sketch a layout (maybe use a different color pen for collectible placement)
+     - blockout in UE4, get it playable
+- try to do everything in less than 5 hours, altogether; scope out your time!!!
+- submit 1 UE4 viewport screenshot to ``g162_leveldesign-hw03``
+- we will playtest each others levels next Wednesday
+
 # week 2 - intro to UE4, due Feb 11
 
 ## reading: GDC China 2012 presentation on Layout
