@@ -8,6 +8,7 @@
 
 ## reading: GDC China 2012 presentation on Pacing
 - slides PDF are on the Slack
+- the slides talk a lot about "Black Forest Inn" in Half-Life 2: Episode Two... you might want to watch a video to see what that's about: https://www.youtube.com/watch?v=p5cyIu01YF4
 - submit reading notes to ``g162_leveldesign-hw03``
 
 ## make: a short level where we move around and collect items
