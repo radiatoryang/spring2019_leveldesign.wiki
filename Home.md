@@ -4,6 +4,16 @@
 
 ***
 
+# week 4 - begin midterm planning
+- read Francis Ching, ch. 5 on Circulation
+- begin work on midterm project: pick a real-world location, conceptualize an experience goal + mechanic, then draw 5 partis + 1 layout (with critical path / gameplay objects labeled)
+
+
+
+
+***
+***
+
 # week 3 - think about pacing + make a level with a mechanic, due Feb 20 (no class on Feb 18)
 
 ## reading: GDC China 2012 presentation on Pacing
