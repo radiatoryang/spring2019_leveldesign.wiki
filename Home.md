@@ -13,6 +13,11 @@
     - then draw 5 partis and 1 layout (with critical path / gameplay objects labeled) *ON PAPER*, and *adapt* the real-world location
     - we will do pinup critiques of your paper drawings on Monday!
 
+## deliverables?
+- upload reading notes
+- upload photos of your site research
+- bring paper sketches
+
 ***
 ***
 
