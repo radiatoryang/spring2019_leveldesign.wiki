@@ -6,10 +6,12 @@
 
 # week 4 - begin midterm planning
 - read Francis Ching, ch. 5 on Circulation
-- begin work on midterm project: pick a real-world location, conceptualize an experience goal + mechanic, then draw 5 partis + 1 layout (with critical path / gameplay objects labeled)
-
-
-
+- begin work on midterm project
+    - pick a real-world location; find the REAL floorplan (on internet or Google Maps?) or sketch as best as you can
+    - make a moodboard with 10+ photos of the real-world location
+    - conceptualize an experience goal + mechanic
+    - then draw 5 partis and 1 layout (with critical path / gameplay objects labeled) *ON PAPER*, and *adapt* the real-world location
+    - we will do pinup critiques of your paper drawings on Monday!
 
 ***
 ***
