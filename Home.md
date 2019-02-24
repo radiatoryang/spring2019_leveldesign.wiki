@@ -5,7 +5,7 @@
 ***
 
 # week 4 - begin midterm planning
-- read Francis Ching, ch. 5 on Circulation
+- read Francis Ching, Form Space and Order ch. 5 on Circulation (see PDF in Slack)... it's mostly pictures, don't worry
 - begin work on midterm project
     - pick a real-world location; find the REAL floorplan (on internet or Google Maps?) or sketch as best as you can
     - make a moodboard with 10+ photos of the real-world location
