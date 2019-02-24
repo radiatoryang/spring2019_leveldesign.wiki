@@ -15,7 +15,7 @@
 
 ## deliverables due on Feb 25
 - upload reading notes to ``g162_leveldesign-hw04``
-- upload photos of your site research to ``g162_leveldesign-hw04``
+- upload photos of your site research (floorplan, moodboard) to ``g162_leveldesign-hw04``
 - bring paper sketches to class for pinup critique
 
 ***
