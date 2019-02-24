@@ -10,12 +10,12 @@
     - pick a real-world location; find the REAL floorplan (on internet or Google Maps?) or sketch as best as you can
     - make a moodboard with 10+ photos of the real-world location
     - conceptualize an experience goal + mechanic
-    - then draw 5 partis and 1 layout (with critical path / gameplay objects labeled) *ON PAPER*, and *adapt* the real-world location
+    - then draw 5 partis and 1 layout (with critical path / gameplay objects labeled) *ON PAPER*, and *adapt* the real-world location (don't copy it! instead, study and adapt!)
     - we will do pinup critiques of your paper drawings on Monday!
 
 ## deliverables due on Feb 25
-- upload reading notes to ``g162_leveldesign-hw04``
-- upload photos of your site research (floorplan, moodboard) to ``g162_leveldesign-hw04``
+- upload reading notes to ``#g162_leveldesign-hw04``
+- upload photos of your site research (floorplan, moodboard) to ``#g162_leveldesign-hw04``
 - bring paper sketches to class for pinup critique
 
 ***
