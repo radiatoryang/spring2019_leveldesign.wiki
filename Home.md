@@ -4,6 +4,12 @@
 
 ***
 
+# week 5 - iterate on midterm floorplan and begin blockout
+- revise your floorplan (modify your sketch, or re-draw it entirely on a new page) based on feedback from classmates and Robert
+- begin grayboxing your level; aim to graybox 50-100%, spend at least 5-6 hours
+- try to prototype your level's unique gameplay mechanic in BP (is it collectibles + items? is it button + door?)
+- no reading this week; you'll have a lot to do in UE4 already
+
 # week 4 - begin midterm planning
 - read Francis Ching, Form Space and Order ch. 5 on Circulation (see PDF in Slack)... it's mostly pictures, don't worry
 - begin work on midterm project
