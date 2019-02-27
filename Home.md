@@ -10,7 +10,7 @@
 - try to prototype your level's unique gameplay mechanic in BP (is it collectibles + items? is it button + door? an elevator? a train? a monster? what?)... you might have to look up a tutorial to do that
 - no reading this week; you'll have a lot to do in UE4 already
 
-### deliverables due on March 4th
+### deliverables due before class on March 4th
 - upload a photo of your revised floorplan sketch to ``#g162_leveldesign-hw05``
 - upload a screenshot of your level blockout in UE4 to ``#g162_leveldesign-hw05``
 - upload a screenshot of some NEW Blueprint code to ``#g162_leveldesign-hw05`` (it should be a new feature or puzzle or mechanic you're attempting to prototype, based on what we've learned in class... **it should be NEW code that you wrote yourself, or code that you're practicing from a tutorial**)
