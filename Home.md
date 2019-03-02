@@ -9,6 +9,7 @@
 - begin grayboxing your level; aim to graybox 50-100%, spend at least 5-6 hours... you don't have to finish your blockout, but do try to get to the 50% mark... if it's taking too long, then CUT ROOMS AND SCOPE DOWN
 - try to prototype your level's unique gameplay mechanic in BP (is it collectibles + items? is it button + door? an elevator? a train? a monster? what?)... you might have to look up a tutorial to do that
 - no reading this week; you'll have a lot to do in UE4 already
+- an automatic sliding door blueprint tutorial (but via different methods than the one we made in lecture): https://wiki.unrealengine.com/Blueprint_Automated_Door_Tutorial
 
 ### deliverables due before class on March 4th
 - upload a photo of your revised floorplan sketch to ``#g162_leveldesign-hw05``
