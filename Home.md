@@ -14,7 +14,7 @@
 
 # week 6, iterate on blockout (due March 11)
 - read first half of Form, Space, and Order ch. 6 (see PDF in Slack)
-- upload 1-2 UE4 screenshots of your progress
+- upload 1-2 UE4 screenshots of your progress to ``#g162_leveldesign-hw06``
     - revise blockout, iterate blueprint scripting
     - aim for "alpha" blockout (gameplay/interaction complete) next week, *be ready to playtest*
 
