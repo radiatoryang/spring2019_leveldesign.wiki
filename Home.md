@@ -4,6 +4,22 @@
 
 ***
 
+### midterm project timeline
+- March 11: aim for "gameplay/interaction complete" state
+- March 13: last class before spring break
+- March 18: (spring break, no class) midterm progress check-in due
+- March 25: midterm deliverable is due (short PDF of process / decisions + short walkthrough demo video... more details next week)
+
+***
+
+# week 6, iterate on blockout (due March 11)
+- read first half of Form, Space, and Order ch. 6 (see PDF in Slack)
+- upload 1-2 UE4 screenshots of your progress
+    - revise blockout, iterate blueprint scripting
+    - aim for "alpha" blockout (gameplay/interaction complete) next week, *be ready to playtest*
+
+***
+
 # week 5 - iterate on midterm floorplan and begin blockout
 - revise your floorplan (modify your existing sketch, or re-draw it entirely on a new page) based on feedback from classmates and Robert
 - begin grayboxing your level; aim to graybox 50-100%, spend at least 5-6 hours... you don't have to finish your blockout, but do try to get to the 50% mark... if it's taking too long, then CUT ROOMS AND SCOPE DOWN
