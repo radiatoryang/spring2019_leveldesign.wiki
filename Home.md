@@ -13,8 +13,8 @@
 ***
 
 # week 6, iterate on blockout (due March 11)
-- read Form, Space, and Order ch. 6 on Classical / Renaissance theories of proportion (read the whole PDF uploaded to the Slack)... submit reading notes to ``#g162_leveldesign-hw06`` (upload ~1 page of notes + a screenshot or sketch from the reading)
-- upload 1-2 UE4 screenshots of your progress to ``#g162_leveldesign-hw06``
+- read Form, Space, and Order ch. 6 on Classical / Renaissance theories of proportion (read the whole PDF uploaded to the Slack)... *upload reading notes to ``#g162_leveldesign-hw06``* (upload ~1 page of notes + a screenshot or sketch from the reading)
+- *upload 1-2 UE4 screenshots of your progress to ``#g162_leveldesign-hw06``*
     - revise blockout, iterate blueprint scripting
     - aim for "alpha" blockout (gameplay/interaction complete) next week, *be ready to playtest*
 
