@@ -4,11 +4,17 @@
 
 ***
 
-### midterm project timeline
-- March 11: aim for "gameplay/interaction complete" state
-- March 13: last class before spring break
-- March 18: (spring break, no class) midterm progress check-in due
-- March 25: midterm deliverable is due (short PDF of process / decisions + short walkthrough demo video... more details next week)
+# week 7 homework... midterm due March 18 + due March 25th
+- March 18: (spring break, no class all week) **midterm progress check-in due:** upload 1+ screenshots of your level in UE4 to show your progress in ``#g162_leveldesign-hw07``
+- March 25: midterm deliverable is due, upload 2 files to ``#g162_leveldesign-mid``
+   - **slide presentation PDF of process / decisions**
+       - 10 slides maximum
+       - show all the materials and research and sketches and screenshots, show us your process
+       - add short text descriptions to explain what is on each slide
+   - **short walkthrough demo video**... this does NOT have to be fancy, you can just record in UE4 with OBS https://obsproject.com/
+       - 5 minutes maximum
+       - include audio commentary: what was your design process? what would the player do here? how does this puzzle or interaction work? why did you put ___ there? help us imagine the experience and intent
+       - upload to a public or unlisted or password protected URL
 
 ***
 
