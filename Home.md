@@ -11,6 +11,11 @@ read this two-part article on env texturing, and post reading notes in ``#g162_l
 - https://environmentart.wordpress.com/2016/06/13/texturing-values-for-environments-part-1/
 - https://environmentart.wordpress.com/2016/06/25/texturing-values-for-environments-part-2/
 
+come up with your final project plan!
+- work on a BFA Capstone or MFA Thesis or art pass your midterm blockout to completion
+- you can work in groups of 1-4 people
+- ideally you know what you want to do by Wednesday, March 27
+
 make an art pass plan for final project (if group project, make one plan together)
 - this will consist of **3 large JPGs** (3K+ pixels width / height) uploaded to ``#g162_leveldesign-hw08``
 - **JPG 1: MOODBOARD of 20+ images...** include reference of real-world location, evocative concept art, color palettes, lighting references, movie stills, etc [example: MOODBOARD](http://i.imgur.com/JkvL6Zl.png) [example2: MOODBOARD](https://us.v-cdn.net/5021068/uploads/editor/q1/1pq0t85k9ec3.jpg)
