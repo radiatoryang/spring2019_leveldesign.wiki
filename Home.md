@@ -3,6 +3,35 @@
 - Projects and Blueprints from lecture: browse this github, maybe clone or download it https://github.com/radiatoryang/spring2019_leveldesign
 
 ***
+
+<!--
+# week 9 homework, due April 8
+
+## no class on April 8 or April 10 (Robert is in Berlin)
+
+## read or watch: “Modular Level Design of Fallout 4” (GDC 2016)
+- PDF slides: https://www.slideshare.net/JoelBurgess/gdc-2016-modular-level-design-of-fallout-4
+- video talk: http://gdcvault.com/play/1023202/-Fallout-4-s-Modular
+- submit your notes to ``#g162_leveldesign-hw09``
+
+## make (or modify) some models for your art pass
+choose one:
+- model a **hero prop** (unique gameplay-critical setpiece object / landmark that's important to the whole level)
+- OR model a **modular kit**  (1 floor tile, 2 wall variants, 1 ceiling tile) to use in your level
+
+in ``#g162_leveldesign-hw09``, upload 2 images: 
+- 1 screenshot from modelling tool of your model, WITH WIREFRAME OVERLAY
+- 1 screenshot from UE4 that shows the models imported into the scene
+
+keep this in mind:
+- **USE THE ART PASS PLANNING / REFERENCE RESEARCH YOU ALREADY DID**
+- make sure you model ON THE GRID / get the scale right... at 50% point, make a test-export to UE4 to make sure it looks OK
+- spend 1-3 hours in Maya or Blender, google a tutorial if you're doing something complicated... **just do your best, even if you're not an """artist"""**
+- if you don't trust yourself to model something from scratch, you can get free models from [Turbosquid (high poly)](https://www.turbosquid.com/) or [Google Poly (low poly / random 3D scans)](https://poly.google.com/) and then modify them in Maya or Blender to get your desired result
+- modular pieces should be more detailed than a cube: I should be able to guess what it's made of / what kind of architecture it is, just from the shape and surface details... [read more advice / process for modular sets here](http://www.philipk.net/tutorials/modular_sets/modular_sets.html)
+-->
+
+
 # week 8 homework, due April 1
 
 download and install Maya 2018+ for a quick "intro to Maya" review / primer next week... you can get it for free with your @nyu.edu e-mail here: https://www.autodesk.com/education/home
