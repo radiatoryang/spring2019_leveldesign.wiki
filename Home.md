@@ -4,7 +4,7 @@
 
 ***
 
-# week 9 homework, due April 8
+# week 9 homework, due April 15
 
 ## no class on April 8 or April 10 (Robert is in Berlin)
 
