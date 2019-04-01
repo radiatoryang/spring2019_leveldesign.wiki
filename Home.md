@@ -4,7 +4,6 @@
 
 ***
 
-<!--
 # week 9 homework, due April 8
 
 ## no class on April 8 or April 10 (Robert is in Berlin)
@@ -29,8 +28,9 @@ keep this in mind:
 - spend 1-3 hours in Maya or Blender, google a tutorial if you're doing something complicated... **just do your best, even if you're not an """artist"""**
 - if you don't trust yourself to model something from scratch, you can get free models from [Turbosquid (high poly)](https://www.turbosquid.com/) or [Google Poly (low poly / random 3D scans)](https://poly.google.com/) and then modify them in Maya or Blender to get your desired result
 - modular pieces should be more detailed than a cube: I should be able to guess what it's made of / what kind of architecture it is, just from the shape and surface details... [read more advice / process for modular sets here](http://www.philipk.net/tutorials/modular_sets/modular_sets.html)
--->
 
+***
+***
 
 # week 8 homework, due April 1
 
