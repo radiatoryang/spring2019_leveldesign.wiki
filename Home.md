@@ -11,7 +11,7 @@
 - slides: https://twvideo01.ubm-us.net/o1/vault/gdc2018/presentations/Yang_Robert_LevelDesignWorkshop.pdf
 - post reading notes to ``#g162_leveldesign-hw11``
 
-## do a re-lighting pass on your level
+## keep working; but also do a re-lighting pass on your level
 - re-light at least 1-2 rooms or areas in your project using some of the concepts from the talk
 - in Unity or UE4, most of your lights should be set to STATIC and you should rebake your lighting (or else your game will run very slow)
 - in ``#g162_leveldesign-hw11`` post an annotated in-editor screenshot from your project, and label the parts in Photoshop:
