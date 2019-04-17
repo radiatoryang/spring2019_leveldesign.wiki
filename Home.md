@@ -4,6 +4,25 @@
 
 ***
 
+# week 11 homework, due April 22
+
+## read or watch: "Level Design Workshop: How To Light A Level" by Robert Yang
+- video: https://youtu.be/09r1B9cVEQY?t=1651
+- slides: https://twvideo01.ubm-us.net/o1/vault/gdc2018/presentations/Yang_Robert_LevelDesignWorkshop.pdf
+- post reading notes to ``#g162_leveldesign-hw11``
+
+## re-light your level
+- re-light at least 1-2 rooms or areas in your project using some of the concepts from the talk
+- in Unity or UE4, most of your lights should be set to STATIC and you should rebake your lighting (or else your game will run very slow)
+- in ``#g162_leveldesign-hw11`` post an annotated in-editor screenshot from your project, and label the parts in Photoshop:
+    - what is the critical path / objects that you want the player to notice?
+    - what are the key lights, fill lights, and rim lights? what direction are they pointing, and why?
+    - what kinds of light colors are you using, and why?
+
+### more advanced lighting resources
+- if you get lots of seams or dark splotches or bugs, you need to fix your lightmap UVs on your meshes... UE4: https://docs.unrealengine.com/en-us/Engine/Content/Types/StaticMeshes/LightmapUnwrapping // Unity: https://docs.unity3d.com/Manual/LightingGiUvs-GeneratingLightmappingUVs.html
+- look at the lighting breakdowns in this Polycount thread "Learning Lighting Art" to understand how complicated lighting rigs can be: https://polycount.com/discussion/comment/2614707/#Comment_2614707 (and keep scrolling)
+
 # week 9 homework, due April 15
 
 ## no class on April 8 or April 10 (Robert is in Berlin)
