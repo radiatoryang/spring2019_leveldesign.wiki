@@ -20,7 +20,9 @@
     - what kinds of light colors are you using, and why?
 
 ### more advanced lighting resources
-- if you get lots of seams or dark splotches or bugs, you need to fix your lightmap UVs on your meshes... UE4: https://docs.unrealengine.com/en-us/Engine/Content/Types/StaticMeshes/LightmapUnwrapping // Unity: https://docs.unity3d.com/Manual/LightingGiUvs-GeneratingLightmappingUVs.html
+- if you get lots of seams or dark splotches or bugs, you need to fix your lightmap UVs on your meshes
+    - UE4: https://docs.unrealengine.com/en-us/Engine/Content/Types/StaticMeshes/LightmapUnwrapping
+    - Unity: https://docs.unity3d.com/Manual/LightingGiUvs-GeneratingLightmappingUVs.html
 - look at the lighting breakdowns in this Polycount thread "Learning Lighting Art" to understand how complicated lighting rigs can be: https://polycount.com/discussion/comment/2614707/#Comment_2614707 (and keep scrolling)
 
 # week 9 homework, due April 15
