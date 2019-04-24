@@ -15,7 +15,9 @@
 - Video: none (sorry, blame GDC)
 - submit reading notes to ``#g162_leveldesign-hw12``
 
-## make: an environmental storytelling scene
+## continue iterating on your final project
+
+## make an environmental storytelling scene
 - based on the reading, make a simple scene in your final project that tells some kind of environmental story
 - submit an in-editor screenshot to ``#g162_leveldesign-hw12``... and don't tell us what the story is... instead, we will try to guess your story in class!
 
