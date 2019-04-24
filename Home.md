@@ -4,6 +4,14 @@
 
 ***
 
+# week 12 homework, due April 29
+
+## read: GDC China 2012 Level Design Workshop - Environmental Storytelling by Steve Gaynor
+- check the PDF on the Slack
+- submit reading notes to ``#g162_leveldesign-hw12``
+
+
+
 # week 11 homework, due April 22
 
 ## read or watch: "Level Design Workshop: How To Light A Level" by Robert Yang
