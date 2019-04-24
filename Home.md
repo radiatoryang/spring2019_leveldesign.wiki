@@ -16,6 +16,7 @@
 - submit reading notes to ``#g162_leveldesign-hw12``
 
 ## continue iterating on your final project
+- BE READY TO PLAYTEST (that is, DON'T BREAK YOUR LEVEL / BUILD)
 
 ## make an environmental storytelling scene
 - based on the reading, make a simple scene in your final project that tells some kind of environmental story
