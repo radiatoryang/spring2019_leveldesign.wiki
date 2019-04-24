@@ -6,11 +6,21 @@
 
 # week 12 homework, due April 29
 
-## read: GDC China 2012 Level Design Workshop - Environmental Storytelling by Steve Gaynor
-- check the PDF on the Slack
+### btw we have 2 weeks of class left
+- I'll detail the final project deliverables next week
+- it'll be due a week after the last day of class (last day: May 13... due date: May 20)
+
+## read: GDC 2010, What Happened Here: Environmental Storytelling by Mattias Worch / Harvey Smith
+- PDF: http://www.worch.com/files/gdc/What_Happened_Here_Web_Notes.pdf
+- Video: none (sorry, blame GDC)
 - submit reading notes to ``#g162_leveldesign-hw12``
 
+## make: an environmental storytelling scene
+- based on the reading, make a simple scene in your final project that tells some kind of environmental story
+- submit an in-editor screenshot to ``#g162_leveldesign-hw12``... and don't tell us what the story is... instead, we will try to guess your story in class!
 
+***
+***
 
 # week 11 homework, due April 22
 
