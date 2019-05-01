@@ -7,7 +7,7 @@
 # due dates for the rest of the semester:
 - May 6: playtest next week
 - May 13: "process presentation" due on last day of class (+ there may or may not be a surprise on May 13th...)
-- May 20: "portfolio page" due after class
+- May 20: "portfolio page" due one week after last class
 
 ## May 13: process presentation (due in-class)
 - one per project
