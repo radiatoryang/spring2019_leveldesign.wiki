@@ -5,11 +5,11 @@
 ***
 
 # due dates for the rest of the semester:
-- playtest next week (May 6)
-- "process presentation" due on last day of class (May 13) (+ there may or may not be a surprise on May 13th...)
-- "portfolio page" due 3 weeks from today (May 20)
+- May 6: playtest next week
+- May 13: "process presentation" due on last day of class (+ there may or may not be a surprise on May 13th...)
+- May 20: "portfolio page" due after class
 
-## process presentation (due May 13, in-class)
+## May 13: process presentation (due in-class)
 - one per project
 - in 7 slides / 7 minutes, summarize the story of your design process
 	- how did the project begin, your initial design goals
@@ -18,7 +18,7 @@
 - reuse, edit, and consolidate slides / materials from before
 - upload the PDF to ``#g162_leveldesign-hw14``... you will present off my laptop for speed / convenience
 
-## portfolio page (due May 20 at 11:59pm EST)
+## May 20: portfolio page (due at 11:59pm EST)
 - one per student
 - make an online portfolio page (or upload a PDF) with the following:
 	- 2+ hi-resolution screenshots (1080p+) from inside the level
