@@ -18,7 +18,7 @@
 - reuse, edit, and consolidate slides / materials from before
 - upload the PDF to ``#g162_leveldesign-hw14``... you will present off my laptop for speed / convenience
 
-## May 20: portfolio page (due at 11:59pm EST)
+## May 20: portfolio page
 - one per student
 - make an online portfolio page (or upload a PDF) with the following:
 	- 2+ hi-resolution screenshots (1080p+) from inside the level<br />
@@ -26,8 +26,7 @@ Unity: use [ScreenCapture.CaptureScreenshot](https://docs.unity3d.com/ScriptRefe
 	- layout overview diagram, with labeled critical path and major setpieces (annotate a screenshot or sketch a floorplan)
 	- short video (3-5 minutes) embed or link, demoing the level... narrate the design and process aloud, give us a tour
 	- 1+ paragraph description and 1+ paragraph about process... undergrads: 250 words and 1 citation, grads: 500 words and 2 citations... _(did you take notes on the readings?...)_
-       
-- (note: if this is your capstone or thesis, you should be doing all of this already anyway)
+- in ``#g162_leveldesign-final``, link to URL or upload PDF by May 20th, 11:59 PM EST
 
 ***
 ***
