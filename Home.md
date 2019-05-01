@@ -25,7 +25,8 @@
 Unity: use [ScreenCapture.CaptureScreenshot](https://docs.unity3d.com/ScriptReference/ScreenCapture.CaptureScreenshot.html) or [Instant Screenshot](https://assetstore.unity.com/packages/tools/instant-screenshot-24122) // Unreal: use [High Resolution Screenshot Tool](https://docs.unrealengine.com/en-us/Engine/Basics/Screenshots)
 	- layout overview diagram, with labeled critical path and major setpieces (annotate a screenshot or sketch a floorplan)
 	- short video (3-5 minutes) embed or link, demoing the level... narrate the design and process aloud, give us a tour
-	- 1+ paragraph description and 1+ paragraph about process... undergrads: 250 words and 1 citation, grads: 500 words and 2 citations
+	- 1+ paragraph description and 1+ paragraph about process... undergrads: 250 words and 1 citation, grads: 500 words and 2 citations... _(did you take notes on the readings?...)_
+       
 - (note: if this is your capstone or thesis, you should be doing all of this already anyway)
 
 ***
