@@ -4,6 +4,32 @@
 
 ***
 
+# due dates for the rest of the semester:
+- playtest next week (May 6)
+- "process presentation" due on last day of class (May 13) (+ there may or may not be a surprise on May 13th...)
+- "portfolio page" due 3 weeks from today (May 20)
+
+## process presentation (due May 13, in-class)
+- one per project
+- in 7 slides / 7 minutes, summarize the story of your design process
+	- how did the project begin, your initial design goals
+	- major challenges / decisions / milestones along the way
+	- in what ways did it work or not work? what did you learn?
+- reuse, edit, and consolidate slides / materials from before
+- upload the PDF to ``#g162_leveldesign-hw14``... you will present off my laptop for speed / convenience
+
+## portfolio page (due May 20 at 11:59pm EST)
+- one per student
+- make an online portfolio page (or upload a PDF) with the following:
+	- 2+ hi-resolution screenshots (1080p+) from inside the level
+	- layout overview diagram, with labeled critical path and major setpieces (annotate a screenshot or sketch a floorplan)
+	- short video (3-5 minutes) embed or link, demoing the level... narrate the design and process aloud, give us a tour
+	- 1+ paragraph description and 1+ paragraph about process... undergrads: 250 words and 1 citation, grads: 500 words and 2 citations
+- (note: if this is your capstone or thesis, you should be doing all of this already anyway)
+
+***
+***
+
 # week 12 homework, due April 29
 
 ### btw we have 2 weeks of class left
